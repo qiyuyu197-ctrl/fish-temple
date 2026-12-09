@@ -23,6 +23,13 @@ const AUTHOR = 'FISH TEMPLE';
 /** 日期刻意排在最近两个月内，读起来像"刚刚写下的" */
 const POSTS = [
   {
+    id: 'post_anemone', file: 'post_anemone.md',
+    title: 'Anemone Echo：Live2D 舞台、桌面壁纸与离线更新是怎么拼起来的',
+    summary: '一个 MementoMori 主题桌面的开发记录：原生模块 + Electron、Live2D 特效层的逐帧限速、壁纸满幅下被焊死的纵向位移、歌词串台的延迟回填，以及自己写一个带逐文件校验的离线更新包。',
+    category: '技术', tags: ["Live2D","Electron","开发记录"],
+    date: '2026-12-09T20:00:00+08:00',
+  },
+  {
     id: 'post_overview', file: 'post_overview.md',
     title: '鱼灵庙现在的样子：十个入口一页看完',
     summary: '站点现状总览：十个入口、1090 张相册、论坛评论、联机扫雷与像素小鱼、网易云登录（站长）、工具台，以及三条边界。',
